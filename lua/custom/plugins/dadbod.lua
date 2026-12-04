@@ -1,15 +1,5 @@
-return {
-  'tpope/vim-dadbod',
-  'kristijanhusak/vim-dadbod-completion',
-  'kristijanhusak/vim-dadbod-ui',
-  setup = function()
-    local cmp = require 'cmp'
-
-    cmp.setup.filetype({ 'sql' }, {
-      sources = {
-        { name = 'vim-dadbod-completion' },
-        { name = 'buffer' },
-      },
-    })
-  end,
+vim.pack.add {
+  'https://github.com/tpope/vim-dadbod',
+  'https://github.com/kristijanhusak/vim-dadbod-completion',
+  'https://github.com/kristijanhusak/vim-dadbod-ui',
 }
